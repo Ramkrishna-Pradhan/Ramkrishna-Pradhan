@@ -9,9 +9,13 @@
 <img alt="Coder GIF" height=250 width=400 src="https://cdn.dribbble.com/users/730703/screenshots/6581243/avento.gif" align="right" />
 
 <h3>✨ About Me:</h3>
-<ul>
- <li>I'm a passionate fullstack developer from India and I’m currently learning React.js and node.js</li>
-</ul>
+
+ As a B.Tech Computer Science student, I love building things that live on the web. I started my journey as a Full Stack Developer, mastering the MERN stack (React, Node.js, Express) to build responsive and scalable web applications.
+
+Currently, I am expanding my technical horizon by diving into Artificial Intelligence and Machine Learning. I am fascinated by the intersection of traditional software engineering and data-driven intelligence, and I am actively learning how to integrate ML models into web platforms.
+
+I am always open to connecting with fellow developers or discussing new opportunities. Feel free to reach out!
+
 
 <h3>💫🌐 Contect Me:</h3>
 <div>

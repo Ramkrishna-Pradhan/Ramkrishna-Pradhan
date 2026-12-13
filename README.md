@@ -26,6 +26,8 @@
 
 - **[Tic-Tac-Tao-Game](https://ramkrishna-pradhan.github.io/TIC-TAC-TAO-GAME/)**:A simple implementation of the classic Tic-Tac-Toe game using HTML ,CSS and JAVASCRIPT.The game features a two-player mode for competing against friends or family, with a simple interface for easy moves. It automatically checks for a winner and detects draws, ensuring smooth gameplay and Players can also restart the game.
 
+- **[Credit-Card-Fraud-Detection](https://github.com/Ramkrishna-Pradhan/Credit-card-fraud-detection/)**:Built an end-to-end machine learning pipeline to detect fraudulent credit card transactions in a highly imbalanced dataset. Performed data cleaning, duplicate removal, correlation-based feature selection and feature scaling, and applied SMOTE to address class imbalance. Trained and compared Random Forest, Logistic Regression and LightGBM models, evaluated them with a confusion matrix, precision, recall and F1-score, and saved the final model for prediction on new transactions.
+
 
 <h1> 💻 Tech Stack:</h1>
 <table align="start">

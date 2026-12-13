@@ -33,25 +33,25 @@
 <table align="start">
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="40" height="40" />
+          <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/cd8d1983-e98a-4ad6-991a-0420e4e23c6b" />
       <br>React
     </td>
     <td align="center" width="96">
       <a href="https://www.python.org/">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="40" height="40" />
+        <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/cdd2d3e4-2a67-4590-b5b6-35bee068dbcc" />
       </a>
       <br>Python
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon" width="40" height="40" />
+        <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/d9407e6c-2b94-4cec-bea0-9ca749f598d1" />
       <br>JavaScript
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/cpp-icon.svg" alt="icon" width="40" height="40" />
+        <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/1b77b9e9-092b-4706-98f0-4036be04bbfe" />
       <br>C++
     </td>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="40" height="40" />
+        <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/a6a00445-18df-4805-9683-37ce08f751a1" />
       <br>MySQL
     </td>
     <td align="center" width="96">
@@ -61,7 +61,7 @@
   </tr>
   <tr>
     <td align="center" width="96">
-        <img src="https://techstack-generator.vercel.app/github-icon.svg" alt="icon" width="40" height="40" />
+        <img width="40" height="40" alt="image" src="https://github.com/user-attachments/assets/2fd761f0-9d6c-4c48-aa17-23c768ce1416" />
       <br>Github
     </td>
     <td align="center" width="96"> 
